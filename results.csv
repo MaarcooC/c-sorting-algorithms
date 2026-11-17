@@ -1,0 +1,16 @@
+algo,case,n,time_ms
+bubble,random,1000,1.0615
+bubble,random,2500,6.4531
+bubble,random,5000,25.1618
+bubble,random,10000,101.0641
+bubble,random,20000,408.8851
+bubble,sorted,1000,0.3408
+bubble,sorted,2500,1.8333
+bubble,sorted,5000,6.1046
+bubble,sorted,10000,24.3539
+bubble,sorted,20000,98.0598
+bubble,reversed,1000,1.2037
+bubble,reversed,2500,7.3709
+bubble,reversed,5000,29.6049
+bubble,reversed,10000,116.9983
+bubble,reversed,20000,466.3963
