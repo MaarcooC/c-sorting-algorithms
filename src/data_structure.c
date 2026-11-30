@@ -9,7 +9,7 @@
  * @param v Root index of the node to heapify.
  * @param n Current heap size (number of active nodes).
  */
-void fixheap(int a[], size_t v, size_t n) {
+void fixheap(int *a, size_t v, size_t n) {
     size_t sx = 2 * v + 1;
 
     if (sx >= n) {
@@ -35,7 +35,7 @@ void fixheap(int a[], size_t v, size_t n) {
  * @param v Root index of the current subtree.
  * @param n Total number of elements in the array.
  */
-void heapify(int a[], size_t v, size_t n) {
+void heapify(int *a, size_t v, size_t n) {
     if (v >= n) {
         return;
     }
@@ -52,7 +52,7 @@ void heapify(int a[], size_t v, size_t n) {
  * @param a Array to be sorted.
  * @param n Number of elements in the array.
  */
-void heap_sort(int a[], size_t n) {
+void heap_sort(int *a, size_t n) {
     if (n <= 1) {
         return;
     }

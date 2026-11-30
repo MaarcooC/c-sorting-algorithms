@@ -22,7 +22,7 @@ void call_merge_sort(int *a, size_t n) {
  * @param m Ending index of the first subarray (midpoint).
  * @param r Ending index of the second subarray.
  */
-void merge(int a[], int p, int m, int r) {
+void merge(int *a, int p, int m, int r) {
     int n1 = m - p + 1;
     int n2 = r - m;
 
@@ -73,7 +73,7 @@ void merge(int a[], int p, int m, int r) {
  * @param p Starting index of the segment.
  * @param r Ending index of the segment.
  */
-void merge_sort(int a[], int p, int r) {
+void merge_sort(int *a, int p, int r) {
     if (p < r) {
         int m = p + (r - p) / 2;
         merge_sort(a, p, m);
@@ -103,7 +103,7 @@ void call_quick_sort(int *a, size_t n) {
  * @param f Ending index of the segment.
  * @return Final index of the pivot after partitioning.
  */
-int partition(int a[], int i, int f) {
+int partition(int *a, int i, int f) {
     int x = a[i];
     int inf = i;
     int sup = f + 1;
@@ -136,7 +136,7 @@ int partition(int a[], int i, int f) {
  * @param i Starting index of the segment.
  * @param f Ending index of the segment.
  */
-void quick_sort(int a[], int i, int f) {
+void quick_sort(int *a, int i, int f) {
     if (i >= f) {
         return;
     }

@@ -23,7 +23,7 @@ void fill_array(int *arr, size_t n, const char *type) {
     for (size_t i = 0; i < n; i++) {
         if (strcmp(type, "sorted") == 0) arr[i] = (int)i;
         else if (strcmp(type, "reversed") == 0) arr[i] = (int)(n - i);
-        else arr[i] = rand();
+        else arr[i] = rand() % (int)n;
     }
 }
 
@@ -32,9 +32,9 @@ int main(void) {
 
     // algorithms
     Algorithm algos[] = {
-        {"bubble", bubble_sort},
-        {"selection sort", sel_sort},
-        {"insertion sort", ins_sort},
+        {"Bubble", bubble_sort},
+        {"Selection sort", sel_sort},
+        {"Insertion sort", ins_sort},
         {"Merge sort", call_merge_sort},
         {"Quick sort", call_quick_sort},
         {"Heap sort", heap_sort}
