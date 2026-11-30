@@ -34,7 +34,9 @@ int main(void) {
     Algorithm algos[] = {
         {"bubble", bubble_sort},
         {"selection sort", sel_sort},
-        {"insertion sort", ins_sort}
+        {"insertion sort", ins_sort},
+        {"Merge sort", call_merge_sort},
+        {"Quick sort", call_quick_sort}
     };
     size_t num_algos = sizeof(algos) / sizeof(algos[0]);
 

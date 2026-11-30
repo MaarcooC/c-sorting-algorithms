@@ -1,4 +1,5 @@
 #include <assert.h>
+#include <stdlib.h>
 #include <stdbool.h>
 #include <stddef.h>
 #include <stdio.h>
@@ -49,6 +50,8 @@ int main(void) {
     run_tests_for("Bubble Sort", bubble_sort);
     run_tests_for("Selection Sort", sel_sort);
     run_tests_for("Insertion Sort", ins_sort);
+    run_tests_for("Merge sort", call_merge_sort);
+    run_tests_for("Quick sort", call_quick_sort);
 
     printf("\nAll tests passed successfully!\n");
     return 0;
