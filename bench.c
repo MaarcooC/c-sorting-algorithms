@@ -37,7 +37,9 @@ int main(void) {
         {"Insertion sort", ins_sort},
         {"Merge sort", call_merge_sort},
         {"Quick sort", call_quick_sort},
-        {"Heap sort", heap_sort}
+        {"Heap sort", heap_sort},
+        {"Integer sort", integer_sort},
+        {"Radix sort", radix_sort}
     };
     size_t num_algos = sizeof(algos) / sizeof(algos[0]);
 

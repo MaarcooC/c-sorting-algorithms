@@ -61,6 +61,7 @@ int main(void) {
     run_tests_for("Quick sort", call_quick_sort, true);
     run_tests_for("Heap sort", heap_sort, true);
     run_tests_for("Integer sort", integer_sort, false);
+    run_tests_for("Radix sort", radix_sort, false);
 
     printf("\nAll tests passed successfully!\n");
     return 0;

@@ -2,18 +2,6 @@
 #include <stdlib.h>
 
 /**
- * @brief Wrapper function that provides a standard interface for Merge Sort,
- *        allowing compatibility with the generic sorting benchmark and test suite.
- *
- * @param a Pointer to the array to be sorted.
- * @param n Number of elements in the array.
- */
-void call_merge_sort(int *a, size_t n) {
-    if (a == NULL || n < 2) return;
-    merge_sort(a, 0, n - 1);
-}
-
-/**
  * @brief Merges two contiguous sorted subarrays a[p..m] and a[m+1..r]
  *        into a single sorted segment — O(n).
  *
@@ -83,15 +71,15 @@ void merge_sort(int *a, int p, int r) {
 }
 
 /**
- * @brief Wrapper function that provides a standard interface for Quick Sort,
+ * @brief Wrapper function that provides a standard interface for Merge Sort,
  *        allowing compatibility with the generic sorting benchmark and test suite.
  *
  * @param a Pointer to the array to be sorted.
  * @param n Number of elements in the array.
  */
-void call_quick_sort(int *a, size_t n) {
+void call_merge_sort(int *a, size_t n) {
     if (a == NULL || n < 2) return;
-    quick_sort(a, 0, n - 1);
+    merge_sort(a, 0, n - 1);
 }
 
 /**
@@ -144,4 +132,16 @@ void quick_sort(int *a, int i, int f) {
     int m = partition(a, i, f);
     quick_sort(a, i, m - 1);
     quick_sort(a, m + 1, f);
+}
+
+/**
+ * @brief Wrapper function that provides a standard interface for Quick Sort,
+ *        allowing compatibility with the generic sorting benchmark and test suite.
+ *
+ * @param a Pointer to the array to be sorted.
+ * @param n Number of elements in the array.
+ */
+void call_quick_sort(int *a, size_t n) {
+    if (a == NULL || n < 2) return;
+    quick_sort(a, 0, n - 1);
 }
