@@ -52,6 +52,7 @@ int main(void) {
     run_tests_for("Insertion Sort", ins_sort);
     run_tests_for("Merge sort", call_merge_sort);
     run_tests_for("Quick sort", call_quick_sort);
+    run_tests_for("Heap sort", heap_sort);
 
     printf("\nAll tests passed successfully!\n");
     return 0;

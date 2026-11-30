@@ -12,5 +12,8 @@ void merge_sort(int a[], int p, int r);
 void call_quick_sort(int *a, size_t n);
 void quick_sort(int a[], int i, int f);
 int partition(int a[], int i, int f);
+void heap_sort(int a[], size_t n);
+void heapify(int a[], size_t v, size_t n);
+void fixheap(int a[], size_t v, size_t n);
 
 #endif
